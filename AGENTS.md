@@ -41,7 +41,7 @@ edition's own repo, under its own milestone.
 - TypeScript constrained to the 6.x line (`^6.0.3`, a range not an exact
   pin) — peer ranges cap below 7.x; don't `add -D typescript@latest` without
   checking peers resolve first
-- Node `>=22.22.0` required, must match `ci.yml`
+- Node `>=22.23.4` required, must match `ci.yml`
 - Edit `AGENTS.md`, not `CLAUDE.md` (it just re-imports this file)
 - Build/dev hits the network if `easyChairProgram`/`GOOGLE_TRANSLATE_API_KEY`
   are set — non-fatal on failure

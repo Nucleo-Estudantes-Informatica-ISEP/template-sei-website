@@ -4,7 +4,7 @@ Reusable [Astro](https://astro.build/) template for SEI-ISEP symposium websites.
 
 ## Installation
 
-Requires Node `>=22.22.0` and [pnpm](https://pnpm.io/) via Corepack.
+Requires Node `>=22.23.4` and [pnpm](https://pnpm.io/) via Corepack.
 
 1. **Create a new project** — click **"Use this template"** above, or clone this repo.
 2. **Install dependencies:**
